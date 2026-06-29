@@ -1,0 +1,23 @@
+amount,location,device_id,time_of_transaction,account_history,transaction_type
+22500,Unknown VPN Gateway,MOB-A1B2-C3D4,09:15,normal,transfer
+8900,Unknown IP (RU-MSK),TAB-E5F6-G7H8,16:40,normal,payment
+9200,Tangerang ID,LAP-I9J0-K1L2,13:25,suspicious,transfer
+12500,Unknown Proxy (CN),MOB-M3N4-O5P6,11:50,normal,withdrawal
+800,Bogor ID,TAB-Q7R8-S9T0,03:45,new,transfer
+3800,Semarang ID,LAP-U1V2-W3X4,14:10,suspicious,withdrawal
+350,Cirebon ID,MOB-Y5Z6-A7B8,22:30,new,payment
+400,Malang ID,TAB-C9D0-E1F2,01:15,new,withdrawal
+26500,Surabaya ID,LAP-G3H4-I5J6,10:30,normal,payment
+3200,Bekasi ID,MOB-K7L8-M9N0,15:20,new,payment
+1700,Solo ID,TAB-O1P2-Q3R4,09:45,new,withdrawal
+950,Unknown Network,LAP-S5T6-U7V8,13:00,normal,withdrawal
+450,Unknown Relay Node,MOB-W9X0-Y1Z2,05:30,normal,payment
+700,Depok ID,TAB-A3B4-C5D6,10:15,new,transfer
+600,Palembang ID,LAP-E7F8-G9H0,11:30,suspicious,payment
+350,Unknown Satellite Link,MOB-I1J2-K3L4,14:45,normal,transfer
+150,Unknown Mesh Net,TAB-M5N6-O7P8,08:00,normal,payment
+300,Bandung ID,LAP-Q9R0-S1T2,14:30,normal,payment
+2200,Jakarta ID,MOB-U3V4-W5X6,10:00,normal,payment
+850,Yogyakarta ID,TAB-W7X8-Y9Z0,11:30,normal,withdrawal
+4500,Medan ID,LAP-A1B2-C3D4,09:00,normal,transfer
+7000,Makassar ID,MOB-E5F6-G7H8,14:00,normal,transfer

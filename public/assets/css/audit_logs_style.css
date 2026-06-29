@@ -1,0 +1,128 @@
+﻿
+.page-header {
+  margin-bottom: 32px;
+}
+
+.page-title {
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: var(--secondary);
+}
+
+.page-subtitle {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 15px;
+  margin: 0;
+}
+
+.audit-table-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.audit-table-wrapper {
+  overflow-x: auto;
+}
+
+.audit-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-family: 'Inter', sans-serif;
+}
+
+.audit-table th {
+  padding: 14px 24px;
+  background: var(--surface-base);
+  color: rgba(255, 255, 255, 0.6);
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  white-space: nowrap;
+}
+
+.audit-table td {
+  padding: 12px 24px;
+  font-size: 14px;
+  color: var(--secondary);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.audit-table tbody tr:nth-child(odd) {
+  background: var(--surface-base);
+}
+
+.audit-table tbody tr:nth-child(even) {
+  background: var(--surface-variant);
+}
+
+.audit-table tbody tr:hover td {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.col-timestamp {
+  font-family: monospace;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 13px;
+}
+
+.col-role {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--border-radius-full);
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--secondary);
+}
+
+.col-role.admin {
+  background: rgba(160, 120, 255, 0.15);
+  color: var(--primary);
+  border: 1px solid rgba(160, 120, 255, 0.3);
+}
+
+.col-role.expert {
+  background: rgba(169, 249, 0, 0.15);
+  color: var(--secondary-fixed);
+  border: 1px solid rgba(169, 249, 0, 0.3);
+}
+
+.col-role.analyst {
+  background: rgba(76, 215, 246, 0.15);
+  color: var(--tertiary);
+  border: 1px solid rgba(76, 215, 246, 0.3);
+}
+
+.col-action {
+  font-weight: 500;
+}
+
+.col-action.create {
+  color: var(--secondary-fixed);
+}
+
+.col-action.update {
+  color: var(--tertiary);
+}
+
+.col-action.delete {
+  color: var(--error);
+}
+
+.col-resource {
+  font-family: monospace;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2px 6px;
+  border-radius: var(--border-radius-default);
+  color: var(--primary);
+}
+
+.col-ip {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 13px;
+}

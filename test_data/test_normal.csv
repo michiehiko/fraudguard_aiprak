@@ -1,0 +1,16 @@
+amount,location,device_id,time_of_transaction,account_history,transaction_type
+142.50,Jakarta ID,ANDR-3C7E-9A2F,09:07,normal,payment
+318.75,Surabaya ID,IOS-8F4B-2C1D,11:43,normal,withdrawal
+499.99,Bandung ID,ANDR-E1D5-7B8C,14:37,normal,transfer
+500.00,Medan ID,IOS-2A9F-6C4E,08:52,normal,payment
+1185.00,Bali ID,ANDR-6D3C-8F1B,15:22,normal,payment
+2680.50,Makassar ID,IOS-B7A4-5E9D,10:14,normal,payment
+3000.00,Denpasar ID,ANDR-9E2F-4B7A,16:58,normal,payment
+587.25,Semarang ID,IOS-4C8D-1A3F,13:19,normal,withdrawal
+740.00,Palembang ID,ANDR-F5B2-7C8E,11:33,normal,withdrawal
+1000.00,Yogyakarta ID,IOS-3E7A-9D2C,09:41,normal,withdrawal
+795.50,Jakarta ID,ANDR-C4F1-6B9E,10:28,normal,transfer
+2440.00,Surabaya ID,IOS-7D2E-4A8F,14:12,normal,transfer
+4385.75,Bandung ID,ANDR-8B5C-3F1D,11:47,normal,transfer
+5000.00,Medan ID,IOS-1F9A-6C2E,13:53,normal,transfer
+6120.00,Pekanbaru ID,ANDR-4A3D-7E8C,12:36,normal,payment

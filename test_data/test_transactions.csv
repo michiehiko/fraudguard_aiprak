@@ -1,0 +1,28 @@
+amount,location,device_id,time_of_transaction,account_history,transaction_type
+21000,Unknown Region,DEV-F01,10:00,normal,payment
+6500,Unknown IP 192.168.5.1,DEV-F02,14:00,normal,payment
+7500,Jakarta Pusat,DEV-F03,14:00,suspicious,transfer
+15000,Unknown City,DEV-F04,12:00,normal,payment
+1000,Jakarta Timur,DEV-F05,03:30,new,transfer
+4500,Bandung Barat,DEV-F06,15:00,suspicious,withdrawal
+500,Surabaya Kota,DEV-F07,23:15,new,payment
+500,Medan Kota,DEV-F08,02:00,new,payment
+30000,Jakarta Selatan,DEV-F09,10:00,normal,payment
+2500,Semarang Utara,DEV-S01,14:00,new,payment
+1800,Yogyakarta,DEV-S02,11:00,new,withdrawal
+800,Unknown Area,DEV-S03,10:00,normal,withdrawal
+300,Unknown Place,DEV-S04,04:30,normal,payment
+500,Bali Denpasar,DEV-S05,10:00,new,transfer
+500,Makassar,DEV-S06,12:00,suspicious,payment
+500,Unknown District,DEV-S07,10:00,normal,transfer
+200,Unknown Village,DEV-S08,10:00,normal,payment
+200,Jakarta Selatan,DEV-N01,14:00,normal,payment
+1500,Bandung Utara,DEV-N02,10:00,normal,payment
+750,Surabaya Timur,DEV-N03,11:00,normal,withdrawal
+3500,Tangerang Kota,DEV-N04,09:00,normal,transfer
+6000,Depok Baru,DEV-N05,14:00,normal,transfer
+4999,Bekasi Timur,DEV-E01,05:00,new,payment
+20001,Unknown Server,DEV-E02,04:59,new,transfer
+100,Jakarta CBD,DEV-E03,22:00,new,withdrawal
+0,Bogor Tengah,DEV-E04,00:00,normal,payment
+25001,Tangerang Sel,DEV-E05,12:00,normal,withdrawal

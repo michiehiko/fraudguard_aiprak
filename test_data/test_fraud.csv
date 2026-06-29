@@ -1,0 +1,19 @@
+amount,location,device_id,time_of_transaction,account_history,transaction_type
+21875.50,Unknown IP (NG-LAG),ANDR-4F2A-9B1C,10:23,normal,transfer
+44230.75,Unknown Location (VPN/US),IOS-E7D3-2A8F,14:17,normal,payment
+7342.00,Unknown IP (VN-HNI),ANDR-B831-5C7E,11:38,normal,payment
+14960.25,Unknown IP (PROXY-TH),IOS-9A2C-F4D8,16:52,new,withdrawal
+8250.00,Makassar ID,ANDR-C3E1-7D9F,10:44,suspicious,transfer
+11780.50,Medan ID,IOS-5B8A-2F1C,13:07,suspicious,transfer
+17650.00,Unknown Location (Node/SG),ANDR-D4B7-8E2A,09:31,normal,payment
+11200.75,Unknown Location (PRXY/AU),IOS-F1C9-3A6D,15:19,new,withdrawal
+2875.00,Jakarta ID,ANDR-7E3F-A1B2,02:17,new,transfer
+485.50,Bandung ID,IOS-2D8C-6E4F,04:08,new,transfer
+5120.00,Surabaya ID,ANDR-9A5C-1D3E,11:52,suspicious,withdrawal
+8350.25,Palembang ID,IOS-4F7B-8C2A,14:33,suspicious,withdrawal
+1425.00,Semarang ID,ANDR-E6D1-4A9C,22:13,new,payment
+765.50,Yogyakarta ID,IOS-3B9F-7E2C,23:51,new,withdrawal
+189.00,Bali ID,ANDR-8C2E-5F7A,01:44,new,payment
+990.00,Denpasar ID,IOS-6A1D-9B3F,03:22,new,withdrawal
+28450.00,Jakarta ID,ANDR-1F4C-8D2E,14:56,normal,transfer
+51200.00,Surabaya ID,IOS-7B3A-2F9C,10:47,normal,payment
